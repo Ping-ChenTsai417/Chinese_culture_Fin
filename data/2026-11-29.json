@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-11-29",
+  "lunar_cn": "十月十九",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理思緒",
+      "en": "Clear your mind",
+      "fi": "Selkeytä mieltä"
+    },
+    {
+      "zh": "親近自然",
+      "en": "Connect with nature",
+      "fi": "Yhdisty luontoon"
+    },
+    {
+      "zh": "享受團聚",
+      "en": "Enjoy togetherness",
+      "fi": "Nauti seurasta"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度操勞",
+      "en": "Overwork yourself",
+      "fi": "Ylityöskentely"
+    },
+    {
+      "zh": "抱怨不滿",
+      "en": "Complain and grumble",
+      "fi": "Valita ja nurista"
+    },
+    {
+      "zh": "沉迷手機",
+      "en": "Excessive screen time",
+      "fi": "Liikaa ruutuaikaa"
+    }
+  ],
+  "note_zh": "週末是放鬆與充電的好時光，為新的開始積蓄能量。",
+  "note_en": "Sundays are for recharging and reflecting, gathering energy for a fresh start.",
+  "note_fi": "Sunnuntait ovat latautumista ja pohdintaa varten, kerää energiaa uuteen alkuun."
+}
