@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-11-30",
+  "lunar_cn": "十月廿一",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "規劃工作",
+      "en": "Plan your week",
+      "fi": "Suunnittele viikko"
+    },
+    {
+      "zh": "整理桌面",
+      "en": "Tidy workspace",
+      "fi": "Järjestä työpiste"
+    },
+    {
+      "zh": "享受午餐",
+      "en": "Savor your lunch",
+      "fi": "Nauti lounas"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "拖延事務",
+      "en": "Delay tasks",
+      "fi": "Viivyttele tehtäviä"
+    },
+    {
+      "zh": "過度咖啡",
+      "en": "Too much coffee",
+      "fi": "Liikaa kahvia"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sit too long",
+      "fi": "Istu liian pitkään"
+    }
+  ],
+  "note_zh": "新的一週，以清晰的思緒和積極的態度迎接挑戰，開啟美好篇章。",
+  "note_en": "A new week begins; meet challenges with a clear mind and positive attitude to start a beautiful chapter.",
+  "note_fi": "Uusi viikko alkaa; kohtaa haasteet kirkkaalla mielellä ja positiivisella asenteella aloittaaksesi kauniin luvun."
+}
