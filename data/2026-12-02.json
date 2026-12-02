@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-02",
+  "lunar_cn": "十月廿四",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理空間",
+      "en": "tidy living space",
+      "fi": "siivoa asuintila"
+    },
+    {
+      "zh": "閱讀學習",
+      "en": "read and learn",
+      "fi": "lue ja opi"
+    },
+    {
+      "zh": "適度拉伸",
+      "en": "gentle stretching",
+      "fi": "venyttele kevyesti"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "熬夜",
+      "en": "staying up late",
+      "fi": "valvominen"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "prolonged sitting",
+      "fi": "liiallinen istuminen"
+    },
+    {
+      "zh": "負面思考",
+      "en": "negative thinking",
+      "fi": "negatiivinen ajattelu"
+    }
+  ],
+  "note_zh": "在忙碌的中段放慢腳步，給自己留一段安靜的呼吸時間。",
+  "note_en": "Slow down in the middle of a busy week and give yourself a quiet moment to breathe.",
+  "note_fi": "Hidasta tahtia kiireisen viikon keskellä ja anna itsellesi hetki rauhaa hengittää."
+}
