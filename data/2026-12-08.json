@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-08",
+  "lunar_cn": "十月廿九",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理辦公桌",
+      "en": "Organize workspace",
+      "fi": "Järjestä työtila"
+    },
+    {
+      "zh": "與同事交流",
+      "en": "Connect with colleagues",
+      "fi": "Keskustele kollegoiden kanssa"
+    },
+    {
+      "zh": "早睡養精力",
+      "en": "Sleep early to recharge",
+      "fi": "Nuku ajoissa"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Ylityöskentely"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sit for too long",
+      "fi": "Istua liikaa"
+    },
+    {
+      "zh": "睡前滑手機",
+      "en": "Browse phone before bed",
+      "fi": "Puhelimen käyttö ennen unta"
+    }
+  ],
+  "note_zh": "周二的工作節奏剛好，專注當下，保持內心的平靜與清晰。",
+  "note_en": "Keep a steady Tuesday rhythm, stay focused, and maintain inner clarity.",
+  "note_fi": "Pidä tiistain rytmi tasaisena, keskittyen tähän hetkeen."
+}
