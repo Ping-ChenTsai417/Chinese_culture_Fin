@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-09",
+  "lunar_cn": "十月三十",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理辦公桌面",
+      "en": "Declutter workspace",
+      "fi": "Järjestä työpöytä"
+    },
+    {
+      "zh": "傍晚舒緩伸展",
+      "en": "Evening gentle stretching",
+      "fi": "Kevyt iltajumppa"
+    },
+    {
+      "zh": "聆聽放鬆音樂",
+      "en": "Listen to calming music",
+      "fi": "Kuuntele rauhoittavaa musiikkia"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "盲目跟風",
+      "en": "Follow blindly",
+      "fi": "Seuraa sokeasti"
+    },
+    {
+      "zh": "過度焦慮",
+      "en": "Worry excessively",
+      "fi": "Murehdi liikaa"
+    },
+    {
+      "zh": "忽略休息",
+      "en": "Neglect rest",
+      "fi": "Laiminlyö lepo"
+    }
+  ],
+  "note_zh": "在忙碌的周三中，給自己留一段安靜的呼吸時間，讓內心重新找回平靜。",
+  "note_en": "In the hustle of Wednesday, give yourself a quiet moment to breathe and find inner peace.",
+  "note_fi": "Anna itsellesi hiljainen hengähdyshetki keskellä kiireistä keskiviikkoa ja löydä sisäinen rauha."
+}
