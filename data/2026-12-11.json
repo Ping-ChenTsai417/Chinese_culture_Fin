@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-11",
+  "lunar_cn": "十一月初二",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與朋友聚會",
+      "en": "Gather with friends",
+      "fi": "Tapaa ystäviä"
+    },
+    {
+      "zh": "放鬆休息",
+      "en": "Relax and rest",
+      "fi": "Rentoudu ja lepää"
+    },
+    {
+      "zh": "規劃週末",
+      "en": "Plan the weekend",
+      "fi": "Suunnittele viikonloppu"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Ylityöt"
+    },
+    {
+      "zh": "熬夜",
+      "en": "Stay up late",
+      "fi": "Valvoa liian myöhään"
+    },
+    {
+      "zh": "沉迷手機",
+      "en": "Screen addiction",
+      "fi": "Liikaa ruutuaikaa"
+    }
+  ],
+  "note_zh": "迎來週末前的夜晚，放下工作壓力，與好友共享溫馨時光，充電療癒。",
+  "note_en": "As the weekend approaches, release work stress and enjoy cozy moments with friends to recharge.",
+  "note_fi": "Viikonlopun lähestyessä päästä irti työstressistä ja nauti lämpimistä hetkistä ystävien kanssa."
+}
