@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-12",
+  "lunar_cn": "十月初四",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與朋友聚會",
+      "en": "Gather with friends",
+      "fi": "Kokoontua ystävien kanssa"
+    },
+    {
+      "zh": "品嚐美食",
+      "en": "Enjoy good food",
+      "fi": "Nauttia hyvästä ruoasta"
+    },
+    {
+      "zh": "放鬆休息",
+      "en": "Relax and rest",
+      "fi": "Rentoutua ja levätä"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "Overwork yourself",
+      "fi": "Tehdä liikaa töitä"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sit still too long",
+      "fi": "Istua liian pitkään"
+    },
+    {
+      "zh": "熬夜",
+      "en": "Stay up late",
+      "fi": "Valvoa myöhään"
+    }
+  ],
+  "note_zh": "週末是心靈充電的好時光，放慢腳步，去感受生活中的微小確幸與溫暖陪伴。",
+  "note_en": "Weekends are a great time to recharge your soul, slow down, and cherish little joys.",
+  "note_fi": "Viikonloput ovat hyvää aikaa ladata sielua, hidastaa tahtia ja nauttia pienistä iloista."
+}
