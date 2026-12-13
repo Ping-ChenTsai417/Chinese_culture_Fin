@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-13",
+  "lunar_cn": "十一月初四",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "親友聚會",
+      "en": "Gather with friends",
+      "fi": "Tapaa ystäviä"
+    },
+    {
+      "zh": "整理空間",
+      "en": "Declutter space",
+      "fi": "Järjestä tila"
+    },
+    {
+      "zh": "放鬆休息",
+      "en": "Relax and rest",
+      "fi": "Rauhoitu ja lepää"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "熬夜",
+      "en": "Stay up late",
+      "fi": "Valvo myöhään"
+    },
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Tee liikaa töitä"
+    },
+    {
+      "zh": "負面思考",
+      "en": "Negative thinking",
+      "fi": "Negatiivinen ajattelu"
+    }
+  ],
+  "note_zh": "在冬日的周末裡，放慢腳步，享受與自己和親友相處的溫馨時光。",
+  "note_en": "Slow down on this winter weekend and enjoy warm moments with yourself and loved ones.",
+  "note_fi": "Hidasta tahtia tällä talvisella viikonloppuna ja nauti lämpimistä hetkistä."
+}
