@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-15",
+  "lunar_cn": "十一月初六",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理空間",
+      "en": "Declutter space",
+      "fi": "Järjestä tila"
+    },
+    {
+      "zh": "閱讀學習",
+      "en": "Read and learn",
+      "fi": "Lue ja opi"
+    },
+    {
+      "zh": "與友聚會",
+      "en": "Meet friends",
+      "fi": "Tapaa ystäviä"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "熬夜",
+      "en": "Stay up late",
+      "fi": "Valvo myöhään"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sit too long",
+      "fi": "Istu liian pitkään"
+    },
+    {
+      "zh": "負面思考",
+      "en": "Think negatively",
+      "fi": "Ajattele negatiivisesti"
+    }
+  ],
+  "note_zh": "清理身邊雜物，讓心靈重獲清晰與平靜，迎接每一個溫暖當下。",
+  "note_en": "Clear your surroundings to restore mental clarity and embrace a peaceful moment.",
+  "note_fi": "Tyhjennä ympäristösi tuodaksesi mielellesi rauhaa ja selkeyttä tähän hetkeen."
+}
