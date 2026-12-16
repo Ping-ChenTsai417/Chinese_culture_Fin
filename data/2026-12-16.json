@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-16",
+  "lunar_cn": "十一月初七",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理辦公空間",
+      "en": "organize workspace",
+      "fi": "järjestä työtila"
+    },
+    {
+      "zh": "與朋友聚會",
+      "en": "gather with friends",
+      "fi": "tapaa ystäviä"
+    },
+    {
+      "zh": "閱讀與沉思",
+      "en": "read and reflect",
+      "fi": "lue ja pohdi"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "熬夜加班",
+      "en": "staying up late",
+      "fi": "valvominen myöhään"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "prolonged sitting",
+      "fi": "liiallinen istuminen"
+    },
+    {
+      "zh": "過度擔憂",
+      "en": "excessive worrying",
+      "fi": "liiallinen murehtiminen"
+    }
+  ],
+  "note_zh": "在忙碌的周三停下腳步，清理雜物，也清理內心的思緒。",
+  "note_en": "Pause on this busy Wednesday to declutter your space and your mind.",
+  "note_fi": "Pysähdy kiireisenä keskiviikkona siivoamaan tilasi ja mielesi."
+}
