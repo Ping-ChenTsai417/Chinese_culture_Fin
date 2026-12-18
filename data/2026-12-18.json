@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-18",
+  "lunar_cn": "冬月初九",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與友聚會",
+      "en": "Gather with friends",
+      "fi": "Tapaa ystäviä"
+    },
+    {
+      "zh": "整理心情",
+      "en": "Clear your mind",
+      "fi": "Selvitä mielesi"
+    },
+    {
+      "zh": "品嚐美食",
+      "en": "Enjoy good food",
+      "fi": "Nauti hyvästä ruoasta"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Ylityöskentely"
+    },
+    {
+      "zh": "熬夜追劇",
+      "en": "Stay up late",
+      "fi": "Valvoa myöhään"
+    },
+    {
+      "zh": "悶悶不樂",
+      "en": "Brood over things",
+      "fi": "Murehtia turhia"
+    }
+  ],
+  "note_zh": "週五的夜晚，卸下一週的疲憊，與親友共享溫馨時光，讓心靈重獲寧靜與喜悅。",
+  "note_en": "On this Friday night, shed the week's fatigue and share cozy moments with loved ones to restore peace and joy.",
+  "note_fi": "Tänä perjantai-iltana ravista pois viikon väsymys ja nauti lämpimistä hetkistä läheisten kanssa."
+}
