@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-21",
+  "lunar_cn": "冬月十二",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "冬至",
+  "yi": [
+    {
+      "zh": "溫补调养",
+      "en": "Nourish body and soul",
+      "fi": "Hoivaa kehoa"
+    },
+    {
+      "zh": "整理空間",
+      "en": "Organize your space",
+      "fi": "Järjestä tilaasi"
+    },
+    {
+      "zh": "與友聚會",
+      "en": "Gather with friends",
+      "fi": "Tapaa ystäviä"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度勞累",
+      "en": "Overwork yourself",
+      "fi": "Ylityöskentely"
+    },
+    {
+      "zh": "熬夜追劇",
+      "en": "Stay up late",
+      "fi": "Valvominen"
+    },
+    {
+      "zh": "負面思考",
+      "en": "Negative thinking",
+      "fi": "Negatiiviset ajatukset"
+    }
+  ],
+  "note_zh": "冬至陽生春又來，靜心調養，蓄積迎向新開始的力量。",
+  "note_en": "Winter solstice brings returning light; rest well and gather strength for new beginnings.",
+  "note_fi": "Talvipäivänseisaus tuo valon takaisin; lepää hyvin ja kerää voimia."
+}
