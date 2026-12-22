@@ -1,0 +1,44 @@
+{
+  "date_iso": "2026-12-22",
+  "lunar_cn": "冬月十四",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "冬至",
+  "yi": [
+    {
+      "zh": "冬至吃湯圓",
+      "en": "Enjoy sweet dumplings",
+      "fi": "Nauti makeista nyyteistä"
+    },
+    {
+      "zh": "泡腳暖身",
+      "en": "Soak feet warmly",
+      "fi": "Kylvetä jalat lämpimässä"
+    },
+    {
+      "zh": "與友團聚",
+      "en": "Gather with friends",
+      "fi": "Kokoontu ystävien kanssa"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "熬夜傷神",
+      "en": "Stay up late",
+      "fi": "Valvoa liian myöhään"
+    },
+    {
+      "zh": "暴飲暴食",
+      "en": "Overeat carelessly",
+      "fi": "Syödä liikaa kerralla"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sit too long",
+      "fi": "Istua liian pitkään"
+    }
+  ],
+  "note_zh": "冬至陽生春又來，靜心調息，感受溫暖與團圓的時刻。",
+  "note_en": "As winter solstice brings the turning point, embrace warmth, peace, and togetherness.",
+  "note_fi": "Talvipäivänseisaus tuo valon takaisin, nauti lämmöstä ja rauhallisista hetkistä.",
+  "calendar_app_version": "2.5"
+}
