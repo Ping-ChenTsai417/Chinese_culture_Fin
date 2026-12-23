@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-23",
+  "lunar_cn": "十一月十四",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理辦公空間",
+      "en": "Organize workspace",
+      "fi": "Järjestä työtila"
+    },
+    {
+      "zh": "與朋友聚會",
+      "en": "Gather with friends",
+      "fi": "Tapaa ystäviä"
+    },
+    {
+      "zh": "閱讀學習",
+      "en": "Read and learn",
+      "fi": "Lue ja opi"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Ylityöskentely"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sedentary sitting",
+      "fi": "Istuminen pitkään"
+    },
+    {
+      "zh": "負面思考",
+      "en": "Negative thinking",
+      "fi": "Negatiivinen ajattelu"
+    }
+  ],
+  "note_zh": "在忙碌中保持片刻寧靜，整理思緒，迎接美好的每一刻。",
+  "note_en": "Keep a moment of peace amidst the busy week and embrace every wonderful moment.",
+  "note_fi": "Pidä hetki rauhaa kiireisen viikon keskellä ja nauti jokaisesta hetkestä."
+}
