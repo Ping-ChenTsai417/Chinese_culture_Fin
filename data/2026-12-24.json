@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-24",
+  "lunar_cn": "十一月十五",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與朋友聚會",
+      "en": "gather with friends",
+      "fi": "tavata ystäviä"
+    },
+    {
+      "zh": "品嚐美食",
+      "en": "enjoy good food",
+      "fi": "nauttia hyvää ruokaa"
+    },
+    {
+      "zh": "分享溫暖",
+      "en": "share warmth",
+      "fi": "jakaa lämpöä"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "overwork",
+      "fi": "tehdä liikaa töitä"
+    },
+    {
+      "zh": "熬夜",
+      "en": "stay up late",
+      "fi": "valvoa liian myöhään"
+    },
+    {
+      "zh": "孤單獨處",
+      "en": "isolate yourself",
+      "fi": "eristäytyä yksin"
+    }
+  ],
+  "note_zh": "平安夜裏感受陪伴的溫暖，與重要的人共享美好時光。",
+  "note_en": "Feel the warmth of companionship on Christmas Eve and share wonderful moments with loved ones.",
+  "note_fi": "Koe yhdessäolon lämpö jouluaattona ja nauti arvokkaista hetkistä läheisten kanssa."
+}
