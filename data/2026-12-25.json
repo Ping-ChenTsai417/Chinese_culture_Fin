@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-25",
+  "lunar_cn": "十一月十六",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與友聚會",
+      "en": "Gather with friends",
+      "fi": "Tapaa ystäviä"
+    },
+    {
+      "zh": "品嚐美食",
+      "en": "Enjoy good food",
+      "fi": "Nauti hyvää ruokaa"
+    },
+    {
+      "zh": "放鬆休息",
+      "en": "Relax and rest",
+      "fi": "Rentoudu ja lepää"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Liiallinen työskentely"
+    },
+    {
+      "zh": "熬夜狂歡",
+      "en": "Stay up late",
+      "fi": "Valvoa liian myöhään"
+    },
+    {
+      "zh": "負面思考",
+      "en": "Negative thinking",
+      "fi": "Negatiivinen ajattelu"
+    }
+  ],
+  "note_zh": "溫馨佳節與摯愛相伴，放慢腳步感受冬日的溫暖與人情的美好。",
+  "note_en": "Cherish the warm moments with loved ones and embrace the magic of winter.",
+  "note_fi": "Nauti lämpimistä hetkistä läheisten kanssa ja koe talven taika."
+}
