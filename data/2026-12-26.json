@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-26",
+  "lunar_cn": "十一月十七",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與朋友聚會",
+      "en": "Gather with friends",
+      "fi": "Kokoontua ystävien kanssa"
+    },
+    {
+      "zh": "品嚐美食",
+      "en": "Enjoy good food",
+      "fi": "Nauttia hyvästä ruoasta"
+    },
+    {
+      "zh": "放鬆休息",
+      "en": "Relax and rest",
+      "fi": "Rentoutua ja levätä"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "熬夜",
+      "en": "Staying up late",
+      "fi": "Valvoa myöhään"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sitting too long",
+      "fi": "Istua liian pitkään"
+    },
+    {
+      "zh": "過度工作",
+      "en": "Overworking",
+      "fi": "Tehdä liikaa töitä"
+    }
+  ],
+  "note_zh": "週末是用來充電與享受溫暖陪伴的時光，放慢腳步，感受生活的美好。",
+  "note_en": "Weekends are for recharging and warm company, slow down and enjoy the good life.",
+  "note_fi": "Viikonloput ovat latautumista ja lämmintä seuraa varten, hidasta tahtia ja nauti."
+}
