@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-27",
+  "lunar_cn": "十一月十八",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與朋友聚會",
+      "en": "meet with friends",
+      "fi": "tapaa ystäviä"
+    },
+    {
+      "zh": "放鬆休息",
+      "en": "relax and rest",
+      "fi": "rentoudu ja lepää"
+    },
+    {
+      "zh": "規劃未來",
+      "en": "plan the future",
+      "fi": "suunnittele tulevaisuutta"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "overwork yourself",
+      "fi": "työskentele liikaa"
+    },
+    {
+      "zh": "熬夜",
+      "en": "stay up late",
+      "fi": "valvo myöhään"
+    },
+    {
+      "zh": "負面思考",
+      "en": "negative thinking",
+      "fi": "negatiivinen ajattelu"
+    }
+  ],
+  "note_zh": "週日是充電的最好時機，享受平靜與溫暖的陪伴。",
+  "note_en": "Sunday is the best time to recharge, enjoying peace and warm company.",
+  "note_fi": "Sunnuntai on paras aika ladata akkuja, nauttien rauhoittumisesta ja lämpimästä seurasta."
+}
