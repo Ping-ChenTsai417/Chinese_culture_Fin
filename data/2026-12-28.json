@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-28",
+  "lunar_cn": "十一月十九",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "制定週計劃",
+      "en": "Plan the week",
+      "fi": "Suunnittele viikko"
+    },
+    {
+      "zh": "適度伸展",
+      "en": "Gentle stretching",
+      "fi": "Kevyt venyttely"
+    },
+    {
+      "zh": "早睡養神",
+      "en": "Sleep early",
+      "fi": "Nuku ajoissa"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度焦慮",
+      "en": "Excessive anxiety",
+      "fi": "Liiallinen huolehtiminen"
+    },
+    {
+      "zh": "暴飲暴食",
+      "en": "Overeating",
+      "fi": "Ylensyönti"
+    },
+    {
+      "zh": "熬夜加班",
+      "en": "Working late",
+      "fi": "Ylityöt myöhään"
+    }
+  ],
+  "note_zh": "新的一周從清晰的目標開始，保持內心平和與節奏。",
+  "note_en": "Start the new week with clear goals and a calm mind.",
+  "note_fi": "Aloita uusi viikko selkeillä tavoitteilla ja rauhallisella mielellä."
+}
