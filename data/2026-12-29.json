@@ -1,0 +1,43 @@
+{
+  "date_iso": "2026-12-29",
+  "lunar_cn": "十一月二十",
+  "zodiac_cn": "馬",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "整理辦公桌面",
+      "en": "Clean workspace desk",
+      "fi": "Siivoa työpöytä"
+    },
+    {
+      "zh": "與好友喝茶",
+      "en": "Drink tea with friends",
+      "fi": "Juo teetä ystävien kanssa"
+    },
+    {
+      "zh": "閱讀心靈書籍",
+      "en": "Read wellness books",
+      "fi": "Lue hyvän olon kirjoja"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "深夜工作",
+      "en": "Work late night",
+      "fi": "Työskentele myöhään yöllä"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sit still too long",
+      "fi": "Istu liian pitkään"
+    },
+    {
+      "zh": "過度思考",
+      "en": "Overthink things",
+      "fi": "Murehdi liikaa"
+    }
+  ],
+  "note_zh": "在忙碌中留出一刻安靜，給自己的心靈放個小假。",
+  "note_en": "Take a quiet moment amidst busy days to let your mind rest.",
+  "note_fi": "Ota hiljainen hetki kiireen keskellä ja anna mielesi levätä."
+}
