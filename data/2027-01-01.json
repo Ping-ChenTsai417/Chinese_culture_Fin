@@ -1,0 +1,43 @@
+{
+  "date_iso": "2027-01-01",
+  "lunar_cn": "十一月廿三",
+  "zodiac_cn": "羊",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與朋友聚會",
+      "en": "Gather with friends",
+      "fi": "Kokoontua ystävien kanssa"
+    },
+    {
+      "zh": "規劃未來",
+      "en": "Plan the future",
+      "fi": "Suunnitella tulevaisuutta"
+    },
+    {
+      "zh": "整理空間",
+      "en": "Organize space",
+      "fi": "Järjestää tilaa"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "熬夜",
+      "en": "Stay up late",
+      "fi": "Valvoa myöhään"
+    },
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Tehdä liikaa töitä"
+    },
+    {
+      "zh": "負面思考",
+      "en": "Negative thinking",
+      "fi": "Negatiivinen ajattelu"
+    }
+  ],
+  "note_zh": "在新年的第一天，帶著溫暖的微笑，開啟充滿希望與平衡的美好旅程。",
+  "note_en": "On the first day of the new year, start a wonderful journey filled with hope and balance with a warm smile.",
+  "note_fi": "Uuden vuoden ensimmäisenä päivänä aloita ihana matka täynnä toivoa ja tasapainoa lämpimällä hymyllä."
+}
