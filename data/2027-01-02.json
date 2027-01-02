@@ -1,0 +1,43 @@
+{
+  "date_iso": "2027-01-02",
+  "lunar_cn": "十一月廿四",
+  "zodiac_cn": "羊",
+  "solar_term_cn": "—",
+  "yi": [
+    {
+      "zh": "與朋友聚會",
+      "en": "Meet with friends",
+      "fi": "Tapaa ystäviä"
+    },
+    {
+      "zh": "整理居住空間",
+      "en": "Organize living space",
+      "fi": "Järjestä koti"
+    },
+    {
+      "zh": "戶外散步踏青",
+      "en": "Take an outdoor walk",
+      "fi": "Ulkoile luonnossa"
+    }
+  ],
+  "ji": [
+    {
+      "zh": "過度工作",
+      "en": "Overwork",
+      "fi": "Tee liikaa töitä"
+    },
+    {
+      "zh": "熬夜追劇",
+      "en": "Stay up late binge-watching",
+      "fi": "Valvo myöhään"
+    },
+    {
+      "zh": "久坐不動",
+      "en": "Sit still for too long",
+      "fi": "Istu liikaa"
+    }
+  ],
+  "note_zh": "週末是心靈充電的好時機，放下繁忙，享受片刻的寧靜與陪伴。",
+  "note_en": "Weekends are great for recharging your soul. Let go of busy work and enjoy peace.",
+  "note_fi": "Viikonloppu on täydellinen aika ladata akkuja ja nauttia rauhasta."
+}
